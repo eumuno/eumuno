@@ -38,9 +38,9 @@ Outside of that, I'm working on my English for the global job market, _attemptin
 
 | Category | Technologies |
 | :--- | :--- |
-| **Languages** | ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) |
+| **Languages** | ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) |
 | **Tools** | ![VS Code](https://img.shields.io/badge/VS_Code-0078D4?style=for-the-badge&logo=visual%20studio%20code&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![Ren'Py](https://img.shields.io/badge/Ren'Py-FF4154?style=for-the-badge) |
-| **Currently Learning** | ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black) ![SQL](https://img.shields.io/badge/SQL-316192?style=for-the-badge&logo=postgresql&logoColor=white) ![Software Security](https://img.shields.io/badge/Software_Security-2C2C2C?style=for-the-badge) |
+| **Currently Learning** | ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black) ![SQL](https://img.shields.io/badge/SQL-316192?style=for-the-badge&logo=postgresql&logoColor=white) ![Software Security](https://img.shields.io/badge/Software_Security-2C2C2C?style=for-the-badge) |
 | **Interests** | ![Cybersecurity](https://img.shields.io/badge/Cybersecurity-151515?style=for-the-badge) ![Backend](https://img.shields.io/badge/Backend-4CAF50?style=for-the-badge) ![Secure Development](https://img.shields.io/badge/Secure_Dev-1976D2?style=for-the-badge) |
 
 ---
