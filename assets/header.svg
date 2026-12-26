@@ -1,1 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 220" width="100%">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#23103A" />
+      <stop offset="38%" stop-color="#5B21B6" />
+      <stop offset="74%" stop-color="#9333EA" />
+      <stop offset="100%" stop-color="#D8B4FE" />
+    </linearGradient>
+    <radialGradient id="glow1" cx="84%" cy="18%" r="42%">
+      <stop offset="0%" stop-color="#F5D0FE" stop-opacity="0.45" />
+      <stop offset="100%" stop-color="#F5D0FE" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="glow2" cx="14%" cy="86%" r="38%">
+      <stop offset="0%" stop-color="#C084FC" stop-opacity="0.32" />
+      <stop offset="100%" stop-color="#C084FC" stop-opacity="0" />
+    </radialGradient>
+  </defs>
 
+  <rect width="900" height="220" rx="22" fill="url(#bg)" />
+  <rect width="900" height="220" rx="22" fill="url(#glow1)" />
+  <rect width="900" height="220" rx="22" fill="url(#glow2)" />
+  <rect x="10" y="10" width="880" height="200" rx="16" fill="none" stroke="#F5D0FE" stroke-opacity="0.28" stroke-width="1.2" />
+
+  
+  <path d="M92 48 Q94 56 102 58 Q94 60 92 68 Q90 60 82 58 Q90 56 92 48 Z" fill="#FAF5FF" opacity="0.85" />
+  <path d="M130 76 Q131 80 135 81 Q131 82 130 86 Q129 82 125 81 Q129 80 130 76 Z" fill="#F5D0FE" opacity="0.7" />
+  <path d="M785 46 Q787 55 796 57 Q787 59 785 68 Q783 59 774 57 Q783 55 785 46 Z" fill="#FAF5FF" opacity="0.9" />
+  <path d="M820 92 Q821.5 97 826 98.5 Q821.5 100 820 105 Q818.5 100 814 98.5 Q818.5 97 820 92 Z" fill="#FAF5FF" opacity="0.7" />
+  <path d="M150 162 Q151.5 167 156 168.5 Q151.5 170 150 175 Q148.5 170 144 168.5 Q148.5 167 150 162 Z" fill="#E9D5FF" opacity="0.65" />
+  <circle cx="748" cy="166" r="2.2" fill="#FAF5FF" opacity="0.6" />
+  <circle cx="110" cy="136" r="1.8" fill="#F5D0FE" opacity="0.55" />
+
+  
+  <text x="450" y="96" text-anchor="middle" fill="#FAF5FF" font-family="Georgia, &#39;Times New Roman&#39;, serif" font-size="44" font-weight="bold" letter-spacing="0.5">
+    Hey, I'm Muno!
+  </text>
+  <text x="450" y="132" text-anchor="middle" fill="#F3E8FF" font-family="&#39;Segoe UI&#39;, -apple-system, BlinkMacSystemFont, sans-serif" font-size="15" letter-spacing="1.4">
+    Software Engineering  ✦  Cybersecurity  ✦  Backend &amp; Full-Stack
+  </text>
+
+  
+  <rect x="330" y="152" width="240" height="30" rx="15" fill="#FFFFFF" fill-opacity="0.14" stroke="#F5D0FE" stroke-opacity="0.35" stroke-width="1" />
+  <text x="450" y="172" text-anchor="middle" fill="#FAF5FF" font-family="&#39;Segoe UI&#39;, -apple-system, BlinkMacSystemFont, sans-serif" font-size="12.5" letter-spacing="0.8">
+    Bruna Rosa · Unipampa
+  </text>
+</svg>
