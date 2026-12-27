@@ -24,7 +24,7 @@ Fora do código, estou aprimorando meu inglês para atuar no mercado global, _te
 </details>
 
 <details>
-<summary>🇬🇧 <b>Click here to read</b></summary>
+<summary>🇺🇸 <b>Click here to read</b></summary>
 <br>
 
 I'm a Software Engineering undergraduate at the Federal University of Pampa (UNIPAMPA) and an incurably curious tech enthusiast. Ever since I first got my hands on a computer, I knew there was no turning back; I was officially doomed. XD
