@@ -11,19 +11,6 @@
 ### ✦ About Me
 
 <details>
-<summary>🇧🇷 <b>Clique aqui para ler</b></summary>
-<br>
-
-Estudante de Engenharia de Software na Universidade Federal do Pampa (UNIPAMPA) e uma curiosa incurável quando o assunto é tecnologia. Desde a primeira vez que tive o mínimo contato com um computador, soube que não havia mais volta e eu estava oficialmente condenada. XD
-
-Atualmente, meu maior interesse está em **Cibersegurança**, especialmente em **Desenvolvimento Seguro** (modelagem de ameaças, arquitetura segura e boas práticas de proteção de dados). Na prática, transito pelo desenvolvimento full-stack, mas confesso que continuo com uma quedinha especial pelo **back-end**.
-
-Também sou do tipo que ama passar madrugadas cafeinadas em expedições aleatórias pela internet (fazer o quê se meu rendimento aumenta durante a solidão da noite? 😌). Na maioria das vezes, acabo indo dormir quando o sol já está bem acordado e claramente irritado comigo.
-
-Fora do código, estou aprimorando meu inglês para atuar no mercado global, _tentando_ aprender alemão só porque sim, traduzindo quadrinhos e desenvolvendo visual novels por puro hobby.
-</details>
-
-<details>
 <summary>🇺🇸 <b>Click here to read</b></summary>
 <br>
 
@@ -34,6 +21,19 @@ My main focus right now is **Cybersecurity**, particularly **Secure Software Dev
 I'm also the sort of person who loves spending caffeine-fuelled nights wandering through random corners of the internet (what can I say? I simply do my best work in the quiet of the night 😌). More often than not, I end up going to bed when the sun is already wide awake and quite clearly annoyed with me.
 
 Outside of code, I'm polishing my English for the global tech market, _attempting_ to learn German just because, translating comics, and making visual novels purely for the fun of it.
+</details>
+
+<details>
+<summary>🇧🇷 <b>Clique aqui para ler</b></summary>
+<br>
+
+Estudante de Engenharia de Software na Universidade Federal do Pampa (UNIPAMPA) e uma curiosa incurável quando o assunto é tecnologia. Desde a primeira vez que tive o mínimo contato com um computador, soube que não havia mais volta e eu estava oficialmente condenada. XD
+
+Atualmente, meu maior interesse está em **Cibersegurança**, especialmente em **Desenvolvimento Seguro** (modelagem de ameaças, arquitetura segura e boas práticas de proteção de dados). Na prática, transito pelo desenvolvimento full-stack, mas confesso que continuo com uma quedinha especial pelo **back-end**.
+
+Também sou do tipo que ama passar madrugadas cafeinadas em expedições aleatórias pela internet (fazer o quê se meu rendimento aumenta durante a solidão da noite? 😌). Na maioria das vezes, acabo indo dormir quando o sol já está bem acordado e claramente irritado comigo.
+
+Fora do código, estou aprimorando meu inglês para atuar no mercado global, _tentando_ aprender alemão só porque sim, traduzindo quadrinhos e desenvolvendo visual novels por puro hobby.
 </details>
 
 <div align="center">
@@ -59,7 +59,7 @@ Outside of code, I'm polishing my English for the global tech market, _attemptin
 You might find _something_ here... or maybe not. 🪻🐼
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-6D28D9?style=for-the-badge&logoColor=FFFFFF)](https://www.linkedin.com/in/eumuno)
-[![Gmail](https://img.shields.io/badge/Gmail-A21CAF?style=for-the-badge&logo=gmail&logoColor=FFFFFF)](mailto:brunarosasup@gmail.com)
+[![Email](https://img.shields.io/badge/Email-A21CAF?style=for-the-badge&logo=gmail&logoColor=FFFFFF)](mailto:brunarosasup@gmail.com)
 [![Instagram](https://img.shields.io/badge/Instagram-C026D3?style=for-the-badge&logo=instagram&logoColor=FFFFFF)](https://www.instagram.com/eumuno)
 [![Discord](https://img.shields.io/badge/Discord-7C3AED?style=for-the-badge&logo=discord&logoColor=FFFFFF)](https://discord.com/users/1069973732828926052)
 [![Ko-fi](https://img.shields.io/badge/Ko--fi-D946EF?style=for-the-badge&logo=kofi&logoColor=FFFFFF)](https://ko-fi.com/eumuno)
